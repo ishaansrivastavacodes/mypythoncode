@@ -2,11 +2,17 @@
 # Write a program that asks 3 questions and prints a custom character card:
 # Ask for a Hero Name, a Superpower, and a Favorite Food using input().
 # Store each answer in its own variable.
-#Print out a summary card using print().
+# Print out a summary card using print().
 
-hero_name = 
+# Get the input from the user
+hero_name = input("What is your hero? ")
+super_power = input("What is your hero's superpower? ")
+favorite_food = input("What is your favorite food? ")
 
-
+# Print a summary card
+print(f"Your hero is {hero_name}")
+print(f"Your hero's superpower  is {super_power}")
+print (f"Your favorite food {favorite_food}")
 
 
 
