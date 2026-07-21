@@ -1,0 +1,1 @@
+# Ask for 3 inputs: favorite food, favorite game, and favorite movie. Print them together in a funny sentence.

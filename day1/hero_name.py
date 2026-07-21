@@ -1,6 +1,6 @@
 # 1. Storing data in variables (labeled boxes)
 hero_name = "Oreh" \
-"II"
+
 power_level = 101010
 
 

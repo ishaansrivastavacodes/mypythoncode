@@ -21,5 +21,20 @@
   "editor.selectionHighlight": false,
   "editor.glyphMargin": false,
   "python.analysis.autoImportCompletions": false,
-  "python.analysis.completeFunctionParens": false
+  "python.analysis.completeFunctionParens": false,
+  "editor.suggest.showSnippets": false,
+  "editor.suggest.showMethods": false,
+  "editor.suggest.showFunctions": false,
+  "editor.suggest.showConstructors": false,
+  "editor.suggest.showFields": false,
+  "editor.suggest.showVariables": false,
+  "editor.suggest.showClasses": false,
+  "editor.suggest.showInterfaces": false,
+  "editor.suggest.showModules": false,
+  "editor.suggest.showProperties": false,
+  "editor.suggest.showEvents": false,
+  "editor.suggest.showOperators": false,
+  "editor.suggest.showUnits": false,
+  "github.copilot.enable": false,
+  "github.copilot.inlineSuggest.enable": false
 }
